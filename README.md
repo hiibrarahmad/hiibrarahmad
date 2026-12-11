@@ -64,7 +64,7 @@ Pin-for-pin UNO-compatible board on 2-layer FR4. Modernized with **USB Type-C**,
 ## Recent activity
 
 <!--START_SECTION:activity-->
-- 🗑️ Deleted branch `ide-build/mw979xdp7fmyug` in [hiibrarahmad/webide](https://github.com/hiibrarahmad/webide) · _2026-11-09_
+- _(no recent public activity yet — check back soon!)_
 <!--END_SECTION:activity-->
 
 <sub>Refreshed hourly from the GitHub Events API.</sub>
